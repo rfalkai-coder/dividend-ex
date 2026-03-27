@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dividend-Ex.de – Ex-Dividende Chancen erkennen, bevor der Markt reagiert</title>
+  <meta name="description" content="Identifiziere profitable Dividend-Capture-Chancen mit Echtzeit Ex-Date Kalender, Smart Alerts und historischem Screener. Für Trader, die schneller sein wollen.">
+  <meta name="keywords" content="Ex-Dividende, Dividend Capture, Ex-Date Kalender, Dividenden Strategie, DAX Dividende">
+  <meta property="og:title" content="Dividend-Ex.de – Ex-Dividende. Vor allen anderen.">
+  <meta property="og:description" content="Datengetriebene Dividend-Capture-Chancen. Echtzeit Ex-Date Kalender für DAX, MDAX und internationale Aktien.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dividend-ex.de">
+  <link rel="canonical" href="https://dividend-ex.de">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2322c55e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%230a0e17' font-family='monospace' font-weight='800' font-size='14'%3EDX%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- ═══ NAV ═══ -->
+  <nav>
+    <a href="/" class="logo" aria-label="Dividend-Ex.de Startseite">
+      <div class="logo-mark">DX</div>
+      Dividend<span>-Ex</span>.de
+    </a>
+    <button class="mobile-toggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#kalender">Ex-Kalender</a></li>
+      <li><a href="#screener">Screener</a></li>
+      <li><a href="#strategie">Strategien</a></li>
+      <li><a href="#watchlist">Watchlist</a></li>
+      <li><a href="#newsletter" class="nav-cta">Kostenlos starten</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="pulse"></span>
+      <span id="exDateCount">17 Ex-Dates diese Woche</span>
+    </div>
+    <h1>Ex-Dividende.<br>Vor allen <em>anderen.</em></h1>
+    <p class="hero-sub">Identifiziere profitable Dividend-Capture-Chancen, bevor der Markt reagiert. Datengetrieben. Automatisiert. Auf den Punkt.</p>
+    <div class="hero-actions">
+      <a href="#kalender" class="btn-primary">Ex-Kalender öffnen →</a>
+      <a href="#strategie" class="btn-secondary">So funktioniert's</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-value">2.400+</span>
+        <span class="hero-stat-label">Aktien überwacht</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-value">5 Jahre</span>
+        <span class="hero-stat-label">Historische Daten</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-value">DAX · MDAX · S&P</span>
+        <span class="hero-stat-label">Märkte abgedeckt</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TICKER ═══ -->
+  <section class="ticker-section" id="kalender">
+    <div class="ticker-header">
+      <h2>Nächste Ex-Dates</h2>
+      <div class="live"><span class="pulse"></span> Live-Daten</div>
+    </div>
+    <div class="ticker-grid">
+
+      <article class="ticker-card" data-days="1">
+        <div class="ticker-card-top">
+          <div>
+            <div class="ticker-symbol">ALV.DE</div>
+            <div class="ticker-name">Allianz SE</div>
+          </div>
+          <div class="ticker-yield yield-high">4.8%</div>
+        </div>
+        <div class="ticker-meta">
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Ex-Date</span>
+            <span class="ticker-meta-value ex-date-imminent">Morgen</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Dividende</span>
+            <span class="ticker-meta-value">€13.80</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Recovery ⌀</span>
+            <span class="ticker-meta-value recovery-good">3.2 Tage</span>
+          </div>
+        </div>
+        <div class="signal-row">
+          <span class="signal signal-strong">● Starkes Signal</span>
+          <span class="capture-score">Score 92</span>
+        </div>
+        <div class="countdown-bar" style="width: 95%;"></div>
+      </article>
+
+      <article class="ticker-card" data-days="3">
+        <div class="ticker-card-top">
+          <div>
+            <div class="ticker-symbol">DTE.DE</div>
+            <div class="ticker-name">Deutsche Telekom</div>
+          </div>
+          <div class="ticker-yield yield-high">3.9%</div>
+        </div>
+        <div class="ticker-meta">
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Ex-Date</span>
+            <span class="ticker-meta-value ex-date-soon">In 3 Tagen</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Dividende</span>
+            <span class="ticker-meta-value">€0.77</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Recovery ⌀</span>
+            <span class="ticker-meta-value recovery-good">2.8 Tage</span>
+          </div>
+        </div>
+        <div class="signal-row">
+          <span class="signal signal-strong">● Starkes Signal</span>
+          <span class="capture-score">Score 88</span>
+        </div>
+        <div class="countdown-bar" style="width: 70%;"></div>
+      </article>
+
+      <article class="ticker-card" data-days="5">
+        <div class="ticker-card-top">
+          <div>
+            <div class="ticker-symbol">BAS.DE</div>
+            <div class="ticker-name">BASF SE</div>
+          </div>
+          <div class="ticker-yield yield-mid">6.2%</div>
+        </div>
+        <div class="ticker-meta">
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Ex-Date</span>
+            <span class="ticker-meta-value ex-date-soon">In 5 Tagen</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Dividende</span>
+            <span class="ticker-meta-value">€3.40</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Recovery ⌀</span>
+            <span class="ticker-meta-value recovery-mid">7.1 Tage</span>
+          </div>
+        </div>
+        <div class="signal-row">
+          <span class="signal signal-mid">● Mittleres Signal</span>
+          <span class="capture-score">Score 64</span>
+        </div>
+        <div class="countdown-bar" style="width: 50%;"></div>
+      </article>
+
+      <article class="ticker-card" data-days="8">
+        <div class="ticker-card-top">
+          <div>
+            <div class="ticker-symbol">MUV2.DE</div>
+            <div class="ticker-name">Münchener Rück</div>
+          </div>
+          <div class="ticker-yield yield-high">3.5%</div>
+        </div>
+        <div class="ticker-meta">
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Ex-Date</span>
+            <span class="ticker-meta-value">In 8 Tagen</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Dividende</span>
+            <span class="ticker-meta-value">€15.00</span>
+          </div>
+          <div class="ticker-meta-item">
+            <span class="ticker-meta-label">Recovery ⌀</span>
+            <span class="ticker-meta-value recovery-good">4.0 Tage</span>
+          </div>
+        </div>
+        <div class="signal-row">
+          <span class="signal signal-strong">● Starkes Signal</span>
+          <span class="capture-score">Score 85</span>
+        </div>
+        <div class="countdown-bar" style="width: 30%;"></div>
+      </article>
+
+    </div>
+    <div class="ticker-footer">
+      <a href="#kalender" class="btn-secondary">Alle 17 Ex-Dates anzeigen →</a>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="features" id="screener">
+    <div class="features-label">Warum Dividend-Ex</div>
+    <h2>Gebaut für Trader,<br>die schneller sein wollen.</h2>
+    <div class="features-grid">
+      <article class="feature-card">
+        <div class="feature-icon fi-green">⚡</div>
+        <h3>Ex-Date Kalender</h3>
+        <p>Alle DAX, MDAX, SDAX und internationale Ex-Dates auf einen Blick. Filterbar nach Rendite, Zeitraum und Signal-Stärke.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon fi-amber">📊</div>
+        <h3>Capture-Screener</h3>
+        <p>Identifiziert Aktien mit überdurchschnittlicher Kurs-Erholung nach dem Ex-Tag. Historische Recovery-Daten aus 5+ Jahren.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon fi-blue">🔔</div>
+        <h3>Smart Alerts</h3>
+        <p>Push-Benachrichtigungen 3 Tage, 1 Tag und am Ex-Tag selbst. Nie wieder eine Chance verpassen.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon fi-green">🎯</div>
+        <h3>Capture Score</h3>
+        <p>Unser proprietärer Score bewertet jede Aktie von 0–100 basierend auf Yield, Recovery-Speed und Volumen-Muster.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon fi-amber">📱</div>
+        <h3>Watchlist & Tracking</h3>
+        <p>Beobachte deine Favoriten und tracke vergangene Trades. Performance-Übersicht über alle deine Capture-Strategien.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon fi-blue">📧</div>
+        <h3>Wöchentlicher Report</h3>
+        <p>Jeden Montag die besten Chancen der Woche in dein Postfach. Mit konkreten Daten, nicht Marketing.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ STRATEGY ═══ -->
+  <section class="strategy" id="strategie">
+    <div class="strategy-container">
+      <div>
+        <div class="strategy-label">⚡ Dividend Capture Strategie</div>
+        <h3>Kaufen. Kassieren. Weiter.</h3>
+        <p>Die Dividend-Capture-Strategie nutzt den Ex-Dividende-Tag gezielt aus: Du kaufst vor dem Stichtag, sicherst dir die Dividende und verkaufst danach. Unser Screener zeigt dir, bei welchen Aktien sich das historisch gelohnt hat.</p>
+        <div class="strategy-note">
+          <strong>Wichtig:</strong> Nicht jede Aktie eignet sich. Der Kursabschlag am Ex-Tag muss schnell aufgeholt werden, damit die Strategie aufgeht. Genau das messen wir.
+        </div>
+      </div>
+      <div class="strategy-steps">
+        <div class="strategy-step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h4>Screener filtern</h4>
+            <p>Finde Aktien mit hoher Yield und schneller historischer Recovery nach dem Ex-Tag.</p>
+          </div>
+        </div>
+        <div class="strategy-step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h4>Vor dem Ex-Date kaufen</h4>
+            <p>Position eröffnen, solange du noch dividendenberechtigt bist. Timing ist alles.</p>
+          </div>
+        </div>
+        <div class="strategy-step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h4>Dividende sichern</h4>
+            <p>Am Ex-Tag fällt der Kurs — deine Dividende ist aber schon gebucht.</p>
+          </div>
+        </div>
+        <div class="strategy-step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h4>Exit nach Recovery</h4>
+            <p>Verkaufe, sobald der Kurs den Abschlag aufgeholt hat. Unsere Daten zeigen dir den optimalen Zeitpunkt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SOCIAL PROOF ═══ -->
+  <section class="social-proof">
+    <div class="proof-track">
+      <div class="proof-item">DAX 40 ✦</div>
+      <div class="proof-item">MDAX ✦</div>
+      <div class="proof-item">SDAX ✦</div>
+      <div class="proof-item">S&P 500 ✦</div>
+      <div class="proof-item">EURO STOXX 50 ✦</div>
+      <div class="proof-item">FTSE 100 ✦</div>
+      <div class="proof-item">SMI ✦</div>
+      <div class="proof-item">DAX 40 ✦</div>
+      <div class="proof-item">MDAX ✦</div>
+      <div class="proof-item">SDAX ✦</div>
+      <div class="proof-item">S&P 500 ✦</div>
+      <div class="proof-item">EURO STOXX 50 ✦</div>
+      <div class="proof-item">FTSE 100 ✦</div>
+      <div class="proof-item">SMI ✦</div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="faq">
+    <h2>Häufige Fragen</h2>
+    <div class="faq-grid">
+      <details class="faq-item">
+        <summary>Was ist das Ex-Dividende-Datum?</summary>
+        <p>Der Ex-Tag (Ex-Dividend Date) ist der Stichtag, ab dem eine Aktie ohne Anspruch auf die nächste Dividende gehandelt wird. Wer die Dividende erhalten will, muss die Aktie <strong>vor</strong> dem Ex-Tag im Depot haben.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Was ist die Dividend-Capture-Strategie?</summary>
+        <p>Eine Kurzfrist-Strategie, bei der du gezielt vor dem Ex-Tag kaufst, die Dividende einstreichst und danach verkaufst. Der Schlüssel ist, Aktien zu finden, deren Kurs den Dividendenabschlag schnell wieder aufholt.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Was ist der Capture Score?</summary>
+        <p>Unser proprietärer Score (0–100) bewertet, wie gut sich eine Aktie für die Capture-Strategie eignet — basierend auf historischer Recovery-Geschwindigkeit, Dividendenrendite und Handelsvolumen.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Ist Dividend-Ex.de eine Anlageberatung?</summary>
+        <p>Nein. Wir stellen Daten und historische Analysen bereit. Jede Investitionsentscheidung liegt bei dir. Vergangene Performance ist kein Indikator für zukünftige Ergebnisse.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ═══ NEWSLETTER CTA ═══ -->
+  <section class="cta-section" id="newsletter">
+    <div class="cta-box">
+      <h2>Nie wieder ein Ex-Date verpassen.</h2>
+      <p>Wöchentlicher Report mit den besten Dividend-Capture-Chancen — direkt in dein Postfach. Kein Spam, nur Daten.</p>
+      <form class="cta-form" id="newsletterForm">
+        <input type="email" placeholder="deine@email.de" required aria-label="E-Mail-Adresse">
+        <button type="submit" class="btn-primary">Eintragen</button>
+      </form>
+      <p class="cta-note">Bereits 1.200+ Trader nutzen unseren Report</p>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">DX</div>
+          Dividend<span>-Ex</span>.de
+        </div>
+        <p>Datengetriebene Dividend-Capture-Analyse für den deutschsprachigen Raum.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produkt</h4>
+        <a href="#">Ex-Kalender</a>
+        <a href="#">Screener</a>
+        <a href="#">Watchlist</a>
+        <a href="#">Smart Alerts</a>
+      </div>
+      <div class="footer-col">
+        <h4>Lernen</h4>
+        <a href="#">Dividend Capture 101</a>
+        <a href="#">Glossar</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Dividend-Ex.de — Alle Rechte vorbehalten.</p>
+      <p class="disclaimer">Keine Anlageberatung. Alle Informationen dienen ausschließlich zu Informationszwecken. Investitionen in Wertpapiere sind mit Risiken verbunden. Vergangene Performance ist kein Indikator für zukünftige Ergebnisse.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
